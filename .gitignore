@@ -74,3 +74,7 @@ qutebrowser/.qutebrowser/history
 
 # Local editor logs
 **/.config/nvim/.nvimlog
+
+# Sketchybar runtime files (state and compiled helper)
+**/.config/sketchybar/.external_spaces_state
+**/.config/sketchybar/helper/helper
