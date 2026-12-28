@@ -177,8 +177,8 @@
     "folds": false,
     "runnables": false,
   },
-  "ui_font_family": "DankMono Nerd Font",
-  "buffer_font_family": "DankMono Nerd Font",
+  "ui_font_family": "BlexMono Nerd Font",
+  "buffer_font_family": "BlexMono Nerd Font",
   "buffer_line_height": {
     "custom": 2,
   },

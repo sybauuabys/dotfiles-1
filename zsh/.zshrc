@@ -24,7 +24,7 @@ alias cd="z"
 #postgres
 export PATH="/Applications/Postgres.app/Contents/Versions/latest/bin:$PATH"
 #starship
-export STARSHIP_CONFIG="$HOME/dotfiles/.config/starship/starship.toml"
+export STARSHIP_CONFIG="$HOME/.config/starship/starship.toml"
 eval "$(starship init zsh)"
 
 export PATH=$PATH:/Users/kagaseo/.spicetify
