@@ -11,12 +11,6 @@ return {
     config = function()
       require("codeium").setup({
         enable_chat = true,
-        server = {
-          api = {
-            host = "localhost",
-            port = 11434,
-          },
-        },
       })
     end,
   },

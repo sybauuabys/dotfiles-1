@@ -19,6 +19,15 @@ alias ls="eza --icons=always"
 
 eval "$(zoxide init zsh)"
 
+# atuin (better shell history)
+eval "$(atuin init zsh)"
+
+# direnv (per-directory env vars)
+eval "$(direnv hook zsh)"
+
+# mise (tool version manager)
+eval "$(mise activate zsh)"
+
 alias cd="z"
 
 #postgres

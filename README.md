@@ -24,7 +24,6 @@ brew install --cask ghostty zed
 brew install stow zoxide neovim borders sketchybar \
   zsh-syntax-highlighting zsh-autosuggestions starship \
   yazi tmux eza kanata television sesh btop opencode fish herdr
-brew install --cask sf-symbols
 
 # Search / Preview Tools
 brew install fzf ripgrep fd bat exiftool ffmpeg mediainfo chafa \
@@ -42,6 +41,13 @@ brew install taskwarrior-tui
 # posting
 curl -LsSf https://astral.sh/uv/install.sh | sh
 uv tool install --python 3.13 posting
+
+# New tools
+brew install atuin direnv mise glow lazygit bottom dust procs \
+  bandwhich docker colima httpie tokei hyperfine
+brew install --cask hammerspoon
+# karabiner-elements needs sudo for its pkg installer:
+# sudo brew install --cask karabiner-elements
 ```
 
 Notes:
@@ -50,6 +56,8 @@ Notes:
 - `aerospace@0.12.0` is not used. It conflicts with the latest AeroSpace.
 - Ghostty, Zed and ZenNotes are installed as apps in `/Applications`. Ghostty and Zed come from Homebrew casks. ZenNotes is not in Homebrew, so install it by hand if needed.
 - PureRef, basalt and sigit are not in Homebrew. Install them by hand if you use them.
+- `bottom` (btm) is a lighter alternative to btop. Both are kept; use whichever you prefer.
+- `karabiner-elements` requires sudo for its package installer. Run with `sudo brew install --cask karabiner-elements`.
 
 ## Link the configs
 
@@ -85,6 +93,12 @@ open -a AeroSpace
 
 # Kanata at login (needs sudo)
 sudo brew services start kanata
+
+# Atuin daemon (optional)
+brew services start atuin
+
+# Colima (Docker runtime)
+colima start
 ```
 
 Borders starts with AeroSpace from the `after-startup-command` line in `aerospace.toml`.
@@ -97,3 +111,4 @@ Tools that are not in this config anymore:
 - WezTerm
 - neofetch
 - DankMono Nerd Font (paid font; Zed uses BlexMono Nerd Font now)
+- karabiner-elements (not installed; kanata is used for keyboard remapping instead)
