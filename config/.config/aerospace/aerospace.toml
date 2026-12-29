@@ -113,14 +113,8 @@ alt-shift-semicolon = 'mode service'
 alt-ctrl-shift-cmd-a = 'mode app'
 
 [mode.app.binding]
-h = ['exec-and-forget open -a "HazeOver"', 'mode main']
-c = ['exec-and-forget open -a "CleanShot X"', 'mode main']
-d = ['exec-and-forget open -a "Dropover"', 'mode main']
-o = ['exec-and-forget open -a "Homerow"', 'mode main']
 z = ['exec-and-forget open -a "Zen"', 'workspace u', 'mode main']
-p = ['exec-and-forget open -a "ZenNotes"', 'workspace o', 'mode main']
 g = ['exec-and-forget open -a "Ghostty"', 'workspace i', 'mode main']
-a = ['exec-and-forget open -a "Antigravity IDE"', 'workspace p', 'mode main']
 esc = ['mode main']
 
 # 'service' binding mode declaration
